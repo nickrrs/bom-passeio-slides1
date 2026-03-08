@@ -1,0 +1,262 @@
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bom Passeio - Dados de Mercado</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;900&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #f5f7fa;
+            font-family: 'Open Sans', sans-serif;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #ffffff;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 60px 80px;
+            box-sizing: border-box;
+        }
+
+        /* Background Pattern */
+        .bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://www.genspark.ai/api/files/s/UM5pobPW');
+            background-size: 400px;
+            opacity: 0.03;
+            z-index: 0;
+        }
+
+        /* Decorative Elements */
+        .top-accent {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 12px;
+            background-color: #0033A0; /* Royal Blue */
+            z-index: 10;
+        }
+
+        .corner-shape {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 300px;
+            height: 300px;
+            background-color: #f0f7ff;
+            border-bottom-left-radius: 100%;
+            z-index: 0;
+        }
+
+        .header {
+            position: relative;
+            z-index: 10;
+            margin-bottom: 3rem;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 20px;
+        }
+
+        .header-content {
+            max-width: 800px;
+        }
+
+        .tag-line {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: #fbbf24; /* Amber accent */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 3rem;
+            line-height: 1.1;
+            color: #1a202c;
+            margin: 0;
+        }
+
+        .highlight-blue {
+            color: #0033A0;
+        }
+
+        .kpi-container {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            justify-content: space-between;
+            align-items: stretch;
+            gap: 40px;
+            flex: 1;
+        }
+
+        .kpi-card {
+            flex: 1;
+            background-color: white;
+            border-radius: 16px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Vertical dividers between KPIs */
+        .kpi-card:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -20px;
+            top: 20%;
+            height: 60%;
+            width: 1px;
+            background-color: #e2e8f0;
+        }
+
+        .kpi-icon {
+            font-size: 2.5rem;
+            color: #fbbf24;
+            margin-bottom: 1rem;
+            background-color: #fffbeb;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .kpi-number {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 5rem;
+            line-height: 1;
+            color: #0033A0;
+            margin: 10px 0;
+            letter-spacing: -2px;
+        }
+
+        .kpi-label {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: #2d3748;
+            margin: 10px 0;
+            line-height: 1.3;
+        }
+
+        .kpi-desc {
+            font-size: 1rem;
+            color: #718096;
+            margin: 0;
+            max-width: 90%;
+        }
+
+        .source-tag {
+            margin-top: auto;
+            font-size: 0.8rem;
+            color: #a0aec0;
+            background-color: #f7fafc;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        /* Branding */
+        .logo-mark {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            opacity: 1;
+            width: 120px;
+            z-index: 10;
+        }
+
+        /* Animation hint (static for PDF but implies dynamism) */
+        .trend-up {
+            color: #10b981; /* Green for positive trend */
+            font-size: 1.5rem;
+            vertical-align: middle;
+            margin-left: 10px;
+        }
+
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<!-- Background Elements -->
+<div class="top-accent"></div>
+<div class="bg-pattern"></div>
+<div class="corner-shape"></div>
+<!-- Header -->
+<div class="header">
+<div class="header-content">
+<span class="tag-line">Dados de Mercado</span>
+<h2>O turismo é um setor <span class="highlight-blue">estratégico</span></h2>
+</div>
+<!-- Optional visual balance element -->
+<div style="width: 100px; height: 4px; background-color: #fbbf24;"></div>
+</div>
+<!-- Main Content: 3 Big KPIs -->
+<div class="kpi-container">
+<!-- KPI 1 -->
+<div class="kpi-card">
+<div class="kpi-icon">
+<i class="fa-solid fa-plane-departure"></i>
+</div>
+<p class="kpi-number">100<span style="font-size: 3rem; vertical-align: top;">+</span> <span style="font-size: 2rem; display: block; margin-top: -10px;">milhões</span></p>
+<p class="kpi-label">Passageiros em voos domésticos</p>
+<p class="kpi-desc">Volume recorde de passageiros transportados dentro do Brasil em 2025.</p>
+<p class="source-tag">Fonte: Gov.br / MTur</p>
+</div>
+<!-- KPI 2 -->
+<div class="kpi-card">
+<div class="kpi-icon">
+<i class="fa-solid fa-chart-line"></i>
+</div>
+<p class="kpi-number">+10,9<span style="font-size: 3rem; vertical-align: super;">%</span></p>
+<p class="kpi-label">Demanda aérea doméstica</p>
+<p class="kpi-desc">Crescimento expressivo registrado em Janeiro de 2026 comparado ao ano anterior.</p>
+<p class="source-tag">Fonte: Panrotas</p>
+</div>
+<!-- KPI 3 -->
+<div class="kpi-card">
+<div class="kpi-icon">
+<i class="fa-solid fa-umbrella-beach"></i>
+</div>
+<p class="kpi-number">4,6<span style="font-size: 3rem; vertical-align: super;">%</span></p>
+<p class="kpi-label">Crescimento do setor</p>
+<p class="kpi-desc">Expansão das atividades turísticas em 2025, atingindo novo recorde histórico.</p>
+<p class="source-tag">Fonte: IBGE / Agência Brasil</p>
+</div>
+</div>
+<!-- Logo -->
+<div class="logo-mark">
+<img alt="Bom Passeio Logo" src="https://www.genspark.ai/api/files/s/iVlNWL6x" style="width: 100%; display: block;"/>
+</div>
+</div>
+</body>
+</html>

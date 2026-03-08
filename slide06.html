@@ -1,0 +1,296 @@
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bom Passeio - Solução</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #f5f7fa;
+            font-family: 'Open Sans', sans-serif;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #ffffff;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 50px 80px;
+            box-sizing: border-box;
+        }
+
+        /* Background Pattern */
+        .bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://www.genspark.ai/api/files/s/UM5pobPW');
+            background-size: 350px;
+            opacity: 0.04;
+            z-index: 0;
+        }
+
+        /* Decorative Elements */
+        .top-shape {
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 400px;
+            height: 400px;
+            background-color: #f0f7ff;
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        .bottom-shape {
+            position: absolute;
+            bottom: -50px;
+            left: -50px;
+            width: 200px;
+            height: 200px;
+            border: 20px solid #f9fafb;
+            border-radius: 50%;
+            z-index: 0;
+        }
+
+        /* Header Section */
+        .header {
+            position: relative;
+            z-index: 10;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .tag-line {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 0.9rem;
+            color: #fbbf24; /* Amber accent */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 3rem;
+            line-height: 1.1;
+            color: #1a202c;
+            margin: 0 0 10px 0;
+        }
+
+        .header-desc {
+            font-size: 1.2rem;
+            color: #718096;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Flow Chart Section */
+        .flow-container {
+            position: relative;
+            z-index: 10;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex: 1;
+            padding: 0 20px;
+        }
+
+        .step-card {
+            flex: 1;
+            background-color: white;
+            border-radius: 20px;
+            padding: 30px 20px;
+            box-shadow: 0 15px 30px rgba(0, 51, 160, 0.08);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            border-bottom: 6px solid #0033A0;
+            transition: transform 0.3s ease;
+            z-index: 2;
+            max-width: 300px;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 40px;
+            background-color: #0033A0;
+            color: white;
+            border-radius: 50%;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 4px solid white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .icon-circle {
+            width: 100px;
+            height: 100px;
+            background-color: #eff6ff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            margin-top: 10px;
+            color: #0033A0;
+            font-size: 2.5rem;
+        }
+
+        .step-title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: #2d3748;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .step-desc {
+            font-size: 0.95rem;
+            color: #718096;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        /* Connectors (Arrows) */
+        .connector {
+            flex: 0 0 80px;
+            height: 4px;
+            background-color: #e2e8f0;
+            position: relative;
+            margin: 0 15px;
+            border-radius: 2px;
+        }
+
+        .connector::after {
+            content: '\f054'; /* FontAwesome chevron-right */
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            right: -10px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #cbd5e0;
+            font-size: 1.2rem;
+            background-color: white;
+            padding-left: 5px;
+        }
+
+        /* Highlight specific step parts */
+        .highlight-text {
+            color: #0033A0;
+            font-weight: 700;
+        }
+
+        /* Branding */
+        .logo-mark {
+            position: absolute;
+            bottom: 30px;
+            right: 40px;
+            width: 100px;
+            opacity: 1;
+            z-index: 10;
+        }
+
+        .app-mockup-hint {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.8rem;
+            color: #a0aec0;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<!-- Background -->
+<div class="bg-pattern"></div>
+<div class="top-shape"></div>
+<div class="bottom-shape"></div>
+<!-- Header -->
+<div class="header">
+<p class="tag-line">O Ciclo de Valor</p>
+<h2>A Solução <span style="color: #0033A0;">Bom Passeio</span></h2>
+<p class="header-desc">Um ecossistema simples que conecta o dia a dia do morador e turista às melhores atrações da cidade.</p>
+</div>
+<!-- Flow Steps -->
+<div class="flow-container">
+<!-- Step 1 -->
+<div class="step-card">
+<div class="step-number">1</div>
+<div class="icon-circle">
+<i class="fa-solid fa-store"></i>
+</div>
+<h3 class="step-title">Consumir</h3>
+<p class="step-desc">
+                    O usuário realiza compras em <span class="highlight-text">estabelecimentos parceiros</span> da rede (lojas, restaurantes, serviços).
+                </p>
+</div>
+<!-- Arrow -->
+<div class="connector"></div>
+<!-- Step 2 -->
+<div class="step-card">
+<div class="step-number">2</div>
+<div class="icon-circle" style="background-color: #fffbeb; color: #fbbf24;">
+<i class="fa-solid fa-mobile-screen-button"></i>
+</div>
+<h3 class="step-title">Acumular</h3>
+<p class="step-desc">
+                    A cada compra validada, o usuário ganha <span class="highlight-text">pontos no aplicativo</span> Bom Passeio instantaneamente.
+                </p>
+</div>
+<!-- Arrow -->
+<div class="connector"></div>
+<!-- Step 3 -->
+<div class="step-card">
+<div class="step-number">3</div>
+<div class="icon-circle" style="background-color: #f0fdf4; color: #10b981;">
+<i class="fa-solid fa-ticket"></i>
+</div>
+<h3 class="step-title">Trocar</h3>
+<p class="step-desc">
+                    Os pontos viram <span class="highlight-text">experiências turísticas</span>: passeios fluviais, trilhas, museus e gastronomia.
+                </p>
+</div>
+</div>
+<!-- Footer Hint -->
+<div class="app-mockup-hint">
+<i class="fa-solid fa-rotate"></i>
+<span>Ciclo contínuo de fidelização e descoberta</span>
+</div>
+<!-- Logo -->
+<div class="logo-mark">
+<img alt="Bom Passeio Logo" src="https://www.genspark.ai/api/files/s/iVlNWL6x" style="width: 100%; display: block;"/>
+</div>
+</div>
+</body>
+</html>

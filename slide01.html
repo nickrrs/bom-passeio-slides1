@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bom Passeio - Capa</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #f0f0f0;
+            font-family: 'Open Sans', sans-serif;
+        }
+        
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #0044cc; /* Royal Blue fallback */
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        /* Background Pattern Overlay */
+        .bg-pattern {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://www.genspark.ai/api/files/s/UM5pobPW');
+            background-size: 300px;
+            opacity: 0.05;
+            z-index: 1;
+            mix-blend-mode: overlay;
+        }
+
+        /* Abstract shapes for visual interest instead of gradients */
+        .shape-1 {
+            position: absolute;
+            top: -150px;
+            right: -100px;
+            width: 600px;
+            height: 600px;
+            background-color: #003399;
+            border-radius: 50%;
+            opacity: 0.5;
+            z-index: 0;
+        }
+
+        .shape-2 {
+            position: absolute;
+            bottom: -200px;
+            left: -150px;
+            width: 700px;
+            height: 700px;
+            background-color: #002266;
+            border-radius: 50%;
+            opacity: 0.6;
+            z-index: 0;
+        }
+
+        .shape-3 {
+            position: absolute;
+            top: 40%;
+            left: 10%;
+            width: 50px;
+            height: 50px;
+            border: 4px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            z-index: 2;
+        }
+        
+        .shape-4 {
+            position: absolute;
+            bottom: 20%;
+            right: 15%;
+            width: 80px;
+            height: 80px;
+            border: 6px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            z-index: 2;
+        }
+
+        .content-wrapper {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 80%;
+        }
+
+        .logo-container {
+            margin-bottom: 2rem;
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 20px 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            display: inline-block;
+        }
+
+        .logo-img {
+            max-height: 100px;
+            width: auto;
+            display: block;
+        }
+
+        h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            font-size: 5rem;
+            line-height: 1.1;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 400;
+            font-size: 2rem;
+            margin-top: 1rem;
+            margin-bottom: 0;
+            letter-spacing: 1px;
+            color: #e0e7ff;
+        }
+
+        .divider {
+            width: 100px;
+            height: 6px;
+            background-color: #fbbf24; /* Amber/Yellow accent */
+            margin: 2rem auto;
+            border-radius: 3px;
+        }
+
+        .footer-info {
+            position: absolute;
+            bottom: 40px;
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: 600;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 8px 24px;
+            border-radius: 50px;
+            backdrop-filter: blur(5px);
+        }
+
+        /* Decorative dots */
+        .dots-grid {
+            position: absolute;
+            top: 50px;
+            left: 50px;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 8px;
+            z-index: 2;
+        }
+        
+        .dot {
+            width: 4px;
+            height: 4px;
+            background-color: rgba(255,255,255,0.3);
+            border-radius: 50%;
+        }
+
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<!-- Background Elements -->
+<div class="bg-pattern"></div>
+<div class="shape-1"></div>
+<div class="shape-2"></div>
+<div class="shape-3"></div>
+<div class="shape-4"></div>
+<div class="dots-grid">
+<div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+<div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+<div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+<div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div>
+</div>
+<!-- Main Content -->
+<div class="content-wrapper">
+<!-- Using the uploaded logo if possible, otherwise text fallback style -->
+<!-- Assuming the first image is the logo based on context -->
+<div class="logo-container">
+<img alt="Bom Passeio Logo" class="logo-img" src="https://www.genspark.ai/api/files/s/iVlNWL6x"/>
+</div>
+<!-- Fallback text title if logo is not enough or as reinforcement -->
+<!-- <h1>Bom Passeio</h1> -->
+<div class="divider"></div>
+<h2>Turismo que recompensa experiências locais</h2>
+</div>
+<!-- Footer -->
+<div class="footer-info">
+<i class="fa-solid fa-calendar-day"></i>
+<p style="margin: 0;">Sebrae Startup Day — 21/03</p>
+</div>
+</div>
+</body>
+</html>
